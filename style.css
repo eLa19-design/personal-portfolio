@@ -1,0 +1,114 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #fdf6f9; /* Soft pastel blush background */
+    color: #3b3348;            /* Gentle deep plum text */
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 4rem 1.5rem;
+    background: linear-gradient(135deg, #fce7f3, #ede9fe, #e0f2fe); /* Pastel pink -> lavender -> baby blue */
+    border-bottom: 1px solid #f3d8e6;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    color: #7c3aed; /* Soft pastel violet */
+}
+
+header p {
+    font-size: 1.15rem;
+    color: #6b5b7b;
+}
+
+/* Main Content & Sections */
+main {
+    max-width: 800px;
+    margin: 2.5rem auto;
+    padding: 0 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 1.75rem;
+    border-radius: 16px;
+    border: 1px solid #f3e8ff;
+    box-shadow: 0 4px 14px rgba(167, 139, 250, 0.08);
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+section:hover {
+    transform: translateY(-3px);
+    border-color: #d8b4fe;
+    box-shadow: 0 8px 20px rgba(167, 139, 250, 0.16);
+}
+
+section h2 {
+    font-size: 1.35rem;
+    margin-bottom: 0.75rem;
+    color: #6d28d9;
+}
+
+section p {
+    color: #4b425c;
+}
+
+/* Skills List (works if you switch <p> to <ul>) */
+#skills ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-top: 0.5rem;
+}
+
+#skills li {
+    background-color: #f3e8ff; /* Pastel lavender pill */
+    color: #6b21a8;
+    padding: 0.4rem 0.95rem;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border: 1px solid #e9d5ff;
+}
+
+/* Alternate pastel colors for each skill pill */
+#skills li:nth-child(2n) {
+    background-color: #fce7f3; /* Pastel pink */
+    color: #9d174d;
+    border-color: #fbcfe8;
+}
+
+#skills li:nth-child(3n) {
+    background-color: #e0f2fe; /* Pastel sky blue */
+    color: #075985;
+    border-color: #bae6fd;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 600px) {
+    header {
+        padding: 3rem 1rem;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    section {
+        padding: 1.25rem;
+    }
+}
